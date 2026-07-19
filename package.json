@@ -1,0 +1,20 @@
+{
+  "name": "jokebear-codexpet-installer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GitHub-only installer for the JokeBear Codex desktop pet.",
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=18"
+  },
+  "bin": {
+    "jokebear-codexpet": "bin/install.js"
+  },
+  "files": [
+    "bin/install.js",
+    "pet.json",
+    "spritesheet.webp",
+    "README.md",
+    "ATTRIBUTION.md"
+  ]
+}
